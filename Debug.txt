@@ -1,0 +1,17 @@
+Initial Debugging:
+All lines in SetTester.java of failed tests and ones that caused exceptions to be thrown all now have breakpoints.
+
+Bug 1:
+test_A_remove_A_emptySet failed
+Set breakpoint in SetTester.java in line 78.
+Stepped through ArraySet constructor. No problems found.
+The isEmpty method failed and we already fixed the empty method so we put a breakpoint in the test and we used the watch to see the value of rear.
+We realized that the rear value did not change in the add method so we added rear++ to it and it fixed the issue.
+
+Bug 2:
+emptySet_addA_A_testRemoveA failed
+We found out that the while loop never runs because it expects retVal to not be null but that value has to be set to null by default.
+We also found out that it was using rear - 2 in an array index and rear was 1 so it put -1 in the array index and threw an ElementOutOfBoundsException.
+So we changed it to setArray[rear - 1] = setArray[rear];.
+
+Bug 3:

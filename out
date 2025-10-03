@@ -1,0 +1,147 @@
+
+=======================================================
+[38;2;5;219;252mNEW EMPTY SET[0m
+toString() output: []
+emptySet_testToString                         	   PASS
+emptySet_testIsEmpty                          	   PASS
+emptySet_testSize                             	   PASS
+emptySet_testContainsA                        	   PASS
+emptySet_testAddA                             	   PASS
+emptySet_testRemoveA                          	   PASS
+=======================================================
+SCENARIO: [ ] -> add(A) -> [A]
+toString() output: [1]
+emptySet_addA_A_testToString                  	   PASS
+emptySet_addA_A_testIsEmpty                   	   PASS
+emptySet_addA_A_testSize                      	   PASS
+emptySet_addA_A_testContainsA                 	   PASS
+emptySet_addA_A_testContainsB                 	   PASS
+emptySet_addA_A_testAddA                      	   PASS
+[38;2;255;0;0mtestRemove caught unexpected java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 2
+[0m[38;2;255;201;0memptySet_addA_A_testRemoveA                   	***FAIL***[0m
+emptySet_addA_A_testRemoveB                   	   PASS
+=======================================================
+SCENARIO: [A] -> remove(A) -> [ ]
+[38;2;255;0;0m***UNABLE TO RUN/COMPLETE test_A_removeA_emptySet***
+[0m=======================================================
+SCENARIO: [A] -> add(A) -> [A]
+toString() output: [1]
+A_addA_A_testToString                         	   PASS
+A_addA_A_testIsEmpty                          	   PASS
+A_addA_A_testSize                             	   PASS
+A_addA_A_testContainsA                        	   PASS
+A_addA_A_testContainsB                        	   PASS
+A_addA_A_testAddA                             	   PASS
+A_addA_A_testAddB                             	   PASS
+[38;2;255;0;0mtestRemove caught unexpected java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 2
+[0m[38;2;255;201;0mA_addA_A_testRemoveA                          	***FAIL***[0m
+A_addA_A_testRemoveB                          	   PASS
+=======================================================
+SCENARIO: [A] -> add(B) -> [A,B]
+toString() output: [1, 2]
+A_addB_AB_testToString                        	   PASS
+A_addB_AB_testIsEmpty                         	   PASS
+A_addB_AB_testSize                            	   PASS
+A_addB_AB_testContainsA                       	   PASS
+A_addB_AB_testContainsB                       	   PASS
+A_addB_AB_testContainsC                       	   PASS
+A_addB_AB_testAddA                            	   PASS
+A_addB_AB_testAddB                            	   PASS
+A_addB_AB_testAddC                            	   PASS
+A_addB_AB_testRemoveA                         	   PASS
+A_addB_AB_testRemoveB                         	   PASS
+A_addB_AB_testRemoveC                         	   PASS
+=======================================================
+SCENARIO: [A,B] -> remove(A) -> [B]
+toString() output: [2]
+AB_removeA_B_testToString                     	   PASS
+AB_removeA_B_testIsEmpty                      	   PASS
+AB_removeA_B_testSize                         	   PASS
+AB_removeA_B_testContainsA                    	   PASS
+AB_removeA_B_testContainsB                    	   PASS
+AB_removeA_B_testAddA                         	   PASS
+AB_removeA_B_testAddB                         	   PASS
+AB_removeA_B_testRemoveA                      	   PASS
+[38;2;255;0;0mtestRemove caught unexpected java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 2
+[0m[38;2;255;201;0mAB_removeA_B_testRemoveB                      	***FAIL***[0m
+=======================================================
+SCENARIO: [A,B] -> remove(B) -> [A]
+toString() output: [2]
+AB_removeB_A_testToString                     	   PASS
+AB_removeB_A_testSize                         	   PASS
+AB_removeB_A_testIsEmpty                      	   PASS
+[38;2;255;201;0mAB_removeB_A_testContainsA                    	***FAIL***[0m
+[38;2;255;201;0mAB_removeB_A_testContainsB                    	***FAIL***[0m
+AB_removeB_A_testAddA                         	   PASS
+AB_removeB_A_testAddB                         	   PASS
+[38;2;255;201;0mAB_removeB_A_testRemoveA                      	***FAIL***[0m
+[38;2;255;0;0mtestRemove caught unexpected java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 2
+[0m[38;2;255;201;0mAB_removeB_A_testRemoveB                      	***FAIL***[0m
+=======================================================
+SCENARIO: [A,B] -> add(C) -> [A,B,C]
+toString() output: [1, 2, 3]
+AB_addC_ABC_testToString                      	   PASS
+AB_addC_ABC_testIsEmpty                       	   PASS
+AB_addC_ABC_testSize                          	   PASS
+AB_addC_ABC_testContainsA                     	   PASS
+AB_addC_ABC_testContainsB                     	   PASS
+AB_addC_ABC_testContainsC                     	   PASS
+AB_addC_ABC_testContainsD                     	   PASS
+AB_addC_ABC_testAddA                          	   PASS
+AB_addC_ABC_testAddB                          	   PASS
+AB_addC_ABC_testAddC                          	   PASS
+AB_addC_ABC_testAddD                          	   PASS
+AB_addC_ABC_testRemoveA                       	   PASS
+AB_addC_ABC_testRemoveB                       	   PASS
+AB_addC_ABC_testRemoveC                       	   PASS
+AB_addC_ABC_testRemoveD                       	   PASS
+=======================================================
+SCENARIO: [A,B,C] -> remove(A) -> [B,C]
+toString() output: [1, 3]
+ABC_removeA_BC_testToString                   	   PASS
+ABC_removeA_BC_testIsEmpty                    	   PASS
+ABC_removeA_BC_testSize                       	   PASS
+[38;2;255;201;0mABC_removeA_BC_testContainsA                  	***FAIL***[0m
+[38;2;255;201;0mABC_removeA_BC_testContainsB                  	***FAIL***[0m
+ABC_removeA_BC_testContainsC                  	   PASS
+ABC_removeA_BC_testAddA                       	   PASS
+ABC_removeA_BC_testAddB                       	   PASS
+ABC_removeA_BC_testAddC                       	   PASS
+[38;2;255;201;0mABC_removeA_BC_testRemoveA                    	***FAIL***[0m
+[38;2;255;201;0mABC_removeA_BC_testRemoveB                    	***FAIL***[0m
+ABC_removeA_BC_testRemoveC                    	   PASS
+=======================================================
+SCENARIO: [A,B,C] -> remove(B) -> [A,C]
+toString() output: [1, 3]
+ABC_removeB_AC_testToString                   	   PASS
+ABC_removeB_AC_testIsEmpty                    	   PASS
+ABC_removeB_AC_testSize                       	   PASS
+ABC_removeB_AC_testContainsA                  	   PASS
+ABC_removeB_AC_testContainsB                  	   PASS
+ABC_removeB_AC_testContainsC                  	   PASS
+ABC_removeB_AC_testAddA                       	   PASS
+ABC_removeB_AC_testAddB                       	   PASS
+ABC_removeB_AC_testAddC                       	   PASS
+ABC_removeB_AC_testRemoveA                    	   PASS
+ABC_removeB_AC_testRemoveB                    	   PASS
+ABC_removeB_AC_testRemoveC                    	   PASS
+=======================================================
+SCENARIO: [A,B,C] -> remove(C) -> [A,B]
+toString() output: [1, 3]
+ABC_removeC_AB_testToString                   	   PASS
+ABC_removeC_AB_testIsEmpty                    	   PASS
+ABC_removeC_AB_testSize                       	   PASS
+ABC_removeC_AB_testContainsA                  	   PASS
+[38;2;255;201;0mABC_removeC_AB_testContainsB                  	***FAIL***[0m
+[38;2;255;201;0mABC_removeC_AB_testContainsC                  	***FAIL***[0m
+ABC_removeC_AB_testAddA                       	   PASS
+ABC_removeC_AB_testAddB                       	   PASS
+ABC_removeC_AB_testAddC                       	   PASS
+ABC_removeC_AB_testRemoveA                    	   PASS
+[38;2;255;201;0mABC_removeC_AB_testRemoveB                    	***FAIL***[0m
+[38;2;255;201;0mABC_removeC_AB_testRemoveC                    	***FAIL***[0m
+=======================================================
+SCENARIO: [] -> add 1000 elements
+empty_addManyElements_bigSet                  	   PASS
+
+Total Tests Run: 105 of 111,  Passed: 90,  Failed: 15
